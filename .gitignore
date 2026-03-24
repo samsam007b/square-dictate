@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+.env.*
+*.key
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# App bundle output
+*.app/
+launcher
+
+# User data (stored in ~/.config/sqwr-dictate/ — never in the repo)
+config.json
+history.json
+dictionary.json
+crash.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code internal
+CLAUDE.md

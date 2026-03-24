@@ -1,0 +1,27 @@
+[project]
+name = "sqwr-dictate"
+version = "1.0.0"
+description = "Offline macOS dictation app with local Whisper transcription"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "rumps>=0.4.0",
+    "sounddevice>=0.4.6",
+    "mlx-whisper>=0.4.0",
+    "mlx>=0.5.0",
+    "numpy>=1.26.0",
+    "torch>=2.0.0",
+    "pyobjc-framework-Cocoa>=10.0",
+    "pyobjc-framework-Quartz>=10.0",
+    "pyobjc-framework-AVFoundation>=10.0",
+    "pyobjc-framework-ApplicationServices>=10.0",
+]
+
+[project.scripts]
+sqwr-dictate = "sqwr_dictate.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
